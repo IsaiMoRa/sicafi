@@ -1,0 +1,375 @@
+/*Helpers*/
+.p-0 {
+  padding: 0px;
+}
+.text-left{
+    text-align: left !important;
+}
+.mt-30{
+    margin-top: 30px;
+}
+.mt-50{
+    margin-top: 50px;
+}
+.imgfull{
+    border-radius: 5px;
+    object-fit: cover;
+    width: 100%;
+}
+.fullWidth{
+    width: 100% !important;
+}
+.bgBlanco{
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 20px;
+}
+/*Helpers*/
+body {
+  font-family: "Roboto", serif;
+}
+.bg {
+  background-color: #fff;
+}
+.form {
+  width: 100%;
+}
+.logo img {
+  width: 200px;
+  margin-bottom: 10px;
+}
+.tituloLogin {
+    color: #006d4e;
+    font-size: 1.3em;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.tituloLogin strong{
+    color: #95cd51;
+}
+.subtituloLogin {
+  color: #28312c;
+  font-size: .9em;
+  font-weight: bold;
+  text-align: center;
+}
+.imgLogin {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+.botonEnviar {
+    background-color: #f3f3f3;
+    border: none;
+    border-radius: 5px;
+    color: #556080;
+    font-weight: bold;
+    max-width: 60%;
+    padding: 13px;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75);
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75);
+}
+.botonEnviar:hover {
+    background-color: #0d63fe;
+    color: #ffffff;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75);
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75);
+  }
+
+.botonEnviar2 {
+  background-color: #006d4e;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  max-width: 60%;
+  padding: 13px;
+  transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+  transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+}
+.botonEnviar2:hover {
+    background-color: #138061;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+  }
+.inputLogin {
+  width: 60%;
+  margin: 0 auto;
+  border-radius: 5px !important;
+}
+.inputLogin input {
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+.inputLogin input::placeholder {
+  color: #a5a5a5;
+  font-size: 0.9em;
+}
+.password-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+.buttonPass {
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+.iconoContraseña {
+    width: 45px;
+    margin-top: -20px;
+    background: #f3f3f3;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    padding: 9px;
+}
+
+.logoSoc img {
+  width: 250px;
+}
+.logoSOC img{
+    width: 300px;
+}
+
+/*Sistema*/
+.l-navbar {
+    background: #000000;
+    background: -webkit-linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(33, 37, 41, 1) 50%, rgba(0, 109, 78, 1) 100%);
+    background: -moz-linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(33, 37, 41, 1) 50%, rgba(0, 109, 78, 1) 100%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(33, 37, 41, 1) 50%, rgba(0, 109, 78, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#000000", endColorstr="#006D4E", GradientType=0);
+}
+.iconoLogo{
+    width: 25px;
+}
+.logoSistema{
+    width: 130px;
+    vertical-align: middle;
+    filter: brightness(0) invert(1); /
+}
+.l-navbar {
+    padding-top: 0px !important;
+}
+.nav_icon{
+    color: #fff;
+}
+.nav_name{
+    color: #fff;
+}
+#header-toggle{
+    color: #006d4e !important;
+    font-size: 35px !important;
+}
+.iconoSalir {
+    width: 35px;
+    margin: 0 0 0 50px;
+}
+.botonBuscar{
+    background-color: #006d4e;
+    border: 1px solid #006d4e;
+    color: white;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.controlBuscar{
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.nombreUsuario{
+    margin-right: 20px;
+}
+.nombreUsuario p{ 
+    margin-bottom: 0px;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+.nombreUsuario strong{
+    color: #006d4e;
+}
+.nombreUsuario small{
+    font-size: .8em;
+    color: #a5a5a5;
+}
+.header_img img {
+    width: 45px;
+    border: 2px solid #006d4e;
+    border-radius: 50%;
+}
+.header_img {
+    width: 40px;
+    height: 40px;
+    margin: 0 20px;
+    margin-left: 50px;
+}
+.avatar{
+    width: 50px;
+}
+.cardHerramienta{
+    background-color: #f7f7f7;
+    border-radius: 5px;
+    padding: 30px 30px 20px;
+}
+.cardHerramienta p{
+    color: #006d4e;
+    font-size: 1.4em;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 0px;
+    padding-top: 10px;
+}
+.tituloContent{
+    color: #000000;
+    font-size: 2em;
+    font-weight: 900;
+    margin: 10px 0;
+    position: relative; 
+    display: inline-block; 
+}
+.tituloContent::after {
+    background-color: #006d4e; 
+    content: "";
+    right: 0;
+    bottom: 0;
+    width: 50px;     
+    height: 3px;      
+    border-radius: 2px; 
+    position: absolute;
+}
+.subtituloContent{
+    color: #000000;
+    font-size: 1.2em;
+    font-weight: 900;
+    margin: 10px 0;
+    position: relative; 
+    display: inline-block; 
+}
+.subtituloContent::after {
+    background-color: #006d4e; 
+    content: "";
+    right: 0;
+    bottom: 0;
+    width: 50px;     
+    height: 3px;      
+    border-radius: 2px; 
+    position: absolute;
+}
+/******CONTENDOR SICAFI********/
+.contenedorSicafi{
+    background-color: #f7f7f7;
+    border-radius: 5px;
+    padding: 30px 0;
+}
+
+
+/*****TABS******/
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    background-color: #090a0b;
+}
+.tabsAsignados.active {
+    background-color: #006d4e !important;
+    color: #fff;
+}
+.nav-pills .nav-link {
+    background-color: #ebf3f1;
+    color: #006d4e;
+    font-weight: 900;
+    margin: 0 3px;
+}
+/*****TABLE******/
+table th{
+    background: #006d4e;
+    color: #ffffff;
+    font-size: 14px;
+}
+table td{
+    font-size: 14px;
+}
+
+.btnPrioridad{
+    background-color: #96F1A0;
+    font-weight: 600;
+    margin-right: 10px; 
+    padding: 10px 20px;
+}
+.btnReingreso{
+    background-color: #FBFF88;
+    font-weight: 600;
+    margin-right: 10px; 
+    padding: 10px 20px;
+}
+.btnTodos{
+    background: #016d4e;
+    color: #ffff;
+    font-weight: 600;
+    margin-right: 10px; 
+    padding: 10px 20px;
+}
+.prioridad-alta td { 
+    background-color: #96F1A0 !important; 
+}
+.reingreso td{ 
+    background-color: #FBFF88!important; 
+}
+/***MODAL***/
+.cerrarModal {
+    background: #ff3030;
+    border: none;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+}
+.cerrarModal:hover {
+    background: #cd2525;
+    border: none;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+}
+.modal-backdrop{
+    width: 100% !important;
+    max-width: 100% !important;
+}
+.modal-backdrop{
+    display: none;
+}
+.modal {
+    background: rgba(0,0,0,0.5);
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.modalFull{
+    margin: 0 auto;
+    max-width: 85%;
+    width: 85%;
+}
+.contentBody{
+    background-color: #f9f8f8;
+    padding: 10px;
+}
+.colFull{
+    width: 100%;
+}
+.btn-eliminar{
+    background-color: #ff0f0f;
+    color: #fff;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+}
+.btn-eliminar:hover{
+    background-color: #f00d0d;
+    color: #fff;
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+}
+.modal-xl{
+    transition: all 300ms cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+    transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75); /* linear */
+}
